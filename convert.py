@@ -1,7 +1,7 @@
-from converter import *
+from converter_standard import *
+from converter_twos import *
+from converter_excess import *
+from converter_floating import *
+from converter_ascii import *
 # use here
-
-bin_to_dec_twos("0001001", 8)
-
-
 
